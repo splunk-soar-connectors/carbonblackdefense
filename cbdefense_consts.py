@@ -38,7 +38,9 @@ CBD_STATE_FILE_CORRUPT_ERROR = (
 )
 ERROR_CODE_EXCEPTION = "Error code unavailable"
 CBD_JSON_FORMAT_ERROR = "Please provide data in correct json format"
-ERROR_MSG_EXCEPTION = "Unknown error occurred. Please check the asset configuration and|or action parameters."
+ERROR_MSG_EXCEPTION = (
+    "Unknown error occurred. Please check the asset configuration and|or action parameters."
+)
 EXCEPTION_OCCURRED = "Exception occurred: "
 CBD_EMPTY_RESPONSE_NO_HEADER = "Empty response and no information in the header"
 CBD_ERROR_TEXT = "Cannot parse error details"
@@ -46,12 +48,16 @@ CBD_SIEM_ERROR = "The asset configuration parameters siem_key and siem_connector
 CBD_CUSTOM_API_ERROR = "The asset configuration parameters custom_api_key and custom_api_connector_id are required to run this action."
 CBD_ORG_KEY_ERROR = "The asset configuration parameter org_key is required to run this action."
 CBD_API_ERROR = "The asset configuration parameters api_key and api_connector_id are required to run this action."
-CBD_COMPLETED_NOT_EQ_CONTACTED = ", process still not completed so results may vary. please re-try after sometime."
+CBD_COMPLETED_NOT_EQ_CONTACTED = (
+    ", process still not completed so results may vary. please re-try after sometime."
+)
 CBD_NOTIFICATION_API = "/integrationServices/v3/notification"
 CBD_POLICY_UPDATED_SUCCESS = "Policy updated successfully"
 CBD_POLICY_RETRIEVED_SUCCESS = "Policy retrieved successfully"
 CBD_REQUIRED_FIELD_MSG = "Add at least value in one of the following fields: event_type, ip, host name, hash, application, owner"
-CBD_REQUIRED_FIELD_MSG_PROCESS = "Add at least value in one of the following fields: ip, host name, owner"
+CBD_REQUIRED_FIELD_MSG_PROCESS = (
+    "Add at least value in one of the following fields: ip, host name, owner"
+)
 INVALID_INT = "Please provide a valid integer value in the {param}"
 ERROR_NEGATIVE_INT_PARAM = "Please provide a valid non-negative integer value in the {param}"
 NON_ZERO_ERROR = "Please provide non-zero positive integer in {param}"
