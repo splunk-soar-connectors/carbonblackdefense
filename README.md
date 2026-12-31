@@ -1,7 +1,7 @@
 # Carbon Black Defense
 
 Publisher: Splunk <br>
-Connector Version: 3.0.1 <br>
+Connector Version: 3.0.2 <br>
 Product Vendor: Carbon Black <br>
 Product Name: Defense <br>
 Minimum Product Version: 7.0.0
