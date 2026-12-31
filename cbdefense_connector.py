@@ -283,7 +283,7 @@ class CarbonBlackDefenseConnector(BaseConnector):
         action_result = self.add_action_result(ActionResult(dict(param)))
         self.save_progress("Querying policies to test connectivity")
 
-        ret_val, response = self._make_rest_call(consts.CBD_POLICY_API, action_result)
+        ret_val, _response = self._make_rest_call(consts.CBD_POLICY_API, action_result)
 
         if phantom.is_fail(ret_val):
             self.save_progress(consts.TEST_CONNECTIVITY_FAILED)
