@@ -1,4 +1,4 @@
-# File: cbdefense_views.py
+# This source file is cbdefense_views.py.
 #
 # Copyright (c) 2018-2026 Splunk Inc.
 #
